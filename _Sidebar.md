@@ -1,3 +1,1 @@
-* [home] (Home)
- [home] (Home)
-neue Seite
+* [home] (Home) 
